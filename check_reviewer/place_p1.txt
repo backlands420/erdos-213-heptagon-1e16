@@ -1,0 +1,3 @@
+vertices (2d-scaled X, S): [[0, 0], [991905800, 0], [522540360, 18641280], [642851060, 8237280], [352319360, 4769280], [146898160, 8237280], [381580880, -1083360]]
+points 59716 full hits (P not a vertex) 0 points coinciding with a vertex 5 max integral 7
+histogram [(2, 59532), (3, 166), (4, 12), (6, 1), (7, 5)] above 1000000000000000 [(2, 5000)]
